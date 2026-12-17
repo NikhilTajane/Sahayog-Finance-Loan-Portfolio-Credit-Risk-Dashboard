@@ -28,7 +28,7 @@ A high-level snapshot of the portfolio:
 - **Loans by City:** Compares loan volume across Ahmedabad, Bhopal, Coimbatore, Indore, Jaipur, Lucknow, Mumbai, Nagpur, Nashik, Pune, Surat, and Vijayawada.
 
 ### 2. Risk by Segment
-![Risk by Segment Page](Riskbysegment.png)
+![Risk by Segment Page](Risk by segment.png)
 A deeper look into where credit risk is concentrated:
 - **KPIs:** Default Rate (`7.86%`) and At-Risk Loans (`1K`).
 - **Default Rate by Risk Tier & Loan Type:** Checks whether the assigned risk tiers separate defaulters effectively and highlights the riskiest loan products.
@@ -36,7 +36,7 @@ A deeper look into where credit risk is concentrated:
 - **Problem Payments Watchlist:** A conditionally formatted loan-level table (`loan_id`, `borrower_id`, `loan_type`, `problem_payments`) that highlights loans with recurring payment issues in darker red.
 
 ### 3. Trends Over Time
-![Trends Over Time Page](Trendsovertime.png)
+![Trends Over Time Page](Trend over time.png)
 Tracks how the portfolio and credit quality evolved over time:
 - **KPIs:** Running Default Rate (`7.92%`), Late/Missed Payment Rate (`2.12%`), and Overall Default Rate (`7.86%`).
 - **Default Rate % by Cohort Month:** Monitors cohort performance from early 2022 through mid-2025. *(Note: recent cohorts have limited matured loans, so higher volatility there is expected.)*
